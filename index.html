@@ -1,0 +1,277 @@
+<!doctype html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Drum Grill By Farhan — Digital Menu &amp; Online Ordering</title>
+  
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'flame-brand': '#E85D04',
+            'success': '#15803D',
+            'on-success': '#FFFFFF',
+            'light-primary': '#9F3D00',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#C74E00',
+            'light-error': '#BA1A1A',
+            'light-error-container': '#FFDAD6',
+            'light-surface': '#FFF8F5',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#FAF2EE',
+            'light-surface-container': '#F4ECE8',
+            'light-on-surface': '#1E1B19',
+            'light-surface-variant': '#FFDBCD',
+            'light-on-surface-variant': '#594137',
+            'light-outline': '#8D7165',
+            'light-outline-variant': '#E1BFB2',
+            'light-inverse-surface': '#33302D'
+          },
+          fontFamily: {
+            'display': ['"Red Hat Text"', 'sans-serif'],
+            'headline': ['"Red Hat Text"', 'sans-serif'],
+            'title': ['"Red Hat Text"', 'sans-serif'],
+            'body': ['"Instrument Sans"', 'sans-serif'],
+            'label': ['"Instrument Sans"', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Text:wght@500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+
+  <style>.material-symbols-outlined { display:inline-block; width:1em; height:1em; line-height:1!important; overflow:hidden; vertical-align:middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+  <header class="sticky top-0 z-40 bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-16 lg:h-20 flex items-center justify-between gap-4">
+      <a href="#top" class="flex items-center gap-3 shrink-0">
+        <img src="./images/realLogo.jpeg" alt="Drum Grill By Farhan Logo" class="w-11 h-11 lg:w-14 lg:h-14 rounded-full object-cover border border-light-outline-variant" />
+        <div class="flex flex-col">
+          <span class="font-title text-base font-semibold text-light-on-surface leading-tight">Drum Grill</span>
+          <span class="font-body text-xs text-light-on-surface-variant">By Farhan</span>
+        </div>
+      </a>
+      <nav class="hidden lg:flex items-center gap-6 flex-1 justify-center">
+        <a href="#menu" class="font-label text-sm font-semibold hover:text-light-primary">Menu</a>
+        <input id="desktop-search" type="search" placeholder="Search menu items..." class="w-full max-w-xs rounded-full border border-light-outline-variant bg-light-surface px-4 py-2 text-sm focus:border-light-primary focus:outline-none" />
+        <a href="#contact" class="font-label text-sm font-semibold hover:text-light-primary">Contact Us</a>
+        <a href="#about" class="font-label text-sm font-semibold hover:text-light-primary">About</a>
+      </nav>
+      <button id="open-cart-btn" type="button" class="inline-flex items-center gap-2 px-4 h-10 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-sm font-semibold">
+        <span class="material-symbols-outlined text-base">shopping_bag</span>
+        <span class="hidden sm:inline">View Cart</span>
+        <span id="header-cart-count" class="bg-light-on-primary text-light-primary px-2 py-0.5 rounded-full text-xs tabular-nums">0</span>
+      </button>
+    </div>
+  </header>
+
+  <main id="top" class="flex-1">
+    <section class="relative w-full bg-light-inverse-surface overflow-hidden">
+      <div class="relative h-72 sm:h-[460px] w-full">
+        <div class="hero-slide absolute inset-0 transition-opacity duration-300 opacity-100">
+          <img src="./images/hero-sizzling-grill.jpg" alt="Sizzling drum grill" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div class="hero-slide absolute inset-0 transition-opacity duration-300 opacity-0 pointer-events-none">
+          <img src="./images/menu-loaded-fries.jpg" alt="Loaded fries" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div class="hero-slide absolute inset-0 transition-opacity duration-300 opacity-0 pointer-events-none">
+          <img src="./images/menu-chicken-lollipop.jpg" alt="Chicken lollipops" class="w-full h-full object-cover" />
+          <div class="absolute inset-0 bg-black/60"></div>
+        </div>
+        <div class="absolute inset-0 flex items-end sm:items-center">
+          <div class="max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 pb-8 sm:pb-0">
+            <div class="max-w-xl flex flex-col gap-3">
+              <span class="font-label text-xs uppercase tracking-wider text-white font-semibold">By Farhan</span>
+              <h1 class="font-display text-3xl sm:text-5xl font-bold text-white">Sizzling Drums, Smokin' Taste!</h1>
+              <p class="hidden sm:block text-base text-white/90">Explore our signature starters, loaded fries, authentic hummus, and desserts—freshly prepared and ordered directly via WhatsApp.</p>
+              <a href="#menu" class="self-start inline-flex items-center px-6 py-3 rounded-md bg-light-primary text-light-on-primary hover:bg-light-primary-container font-label text-sm font-semibold">Explore Menu</a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="menu" class="py-12 border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-8">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-4">
+          <div>
+            <h2 class="font-headline text-3xl font-bold">Menu</h2>
+            <p class="text-sm text-light-on-surface-variant">Starters &amp; Sides — freshly prepared to order.</p>
+          </div>
+          <div class="flex flex-wrap gap-2">
+            <button data-cat="all" class="cat-btn px-4 py-1.5 rounded-full text-xs font-semibold border bg-light-primary text-light-on-primary border-light-primary">All</button>
+            <button data-cat="starters" class="cat-btn px-4 py-1.5 rounded-full text-xs font-semibold border bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant">Starters &amp; Sides</button>
+            <button data-cat="fries" class="cat-btn px-4 py-1.5 rounded-full text-xs font-semibold border bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant">Fries &amp; Loaded</button>
+            <button data-cat="soups-desserts" class="cat-btn px-4 py-1.5 rounded-full text-xs font-semibold border bg-light-surface-container-lowest text-light-on-surface-variant border-light-outline-variant">Soups &amp; Desserts</button>
+          </div>
+        </div>
+        <div id="menu-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6"></div>
+      </div>
+    </section>
+
+    <section id="about" class="py-12 bg-light-surface-container-low border-b border-light-outline-variant">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
+        <div class="lg:col-span-5 flex justify-center">
+          <img src="./images/realLogo.jpeg" alt="Drum Grill Emblem" class="w-48 h-48 rounded-full object-cover border border-light-outline-variant" />
+        </div>
+        <div class="lg:col-span-7 flex flex-col gap-3">
+          <span class="text-xs font-semibold uppercase tracking-wider text-light-primary">About Us</span>
+          <h2 class="font-headline text-3xl font-bold">Drum Grill By Farhan</h2>
+          <p class="text-base text-light-on-surface-variant">Home of "Sizzling Drums, Smokin' Taste!" Every starter, loaded fry platter, and signature dish is crafted fresh to order—from our monster bread-crumbed Peri Bites and Chicken Lollipops to authentic olive-oil Hummus and traditional Qistah dessert.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="py-12">
+      <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5">
+          <h3 class="font-title font-semibold mb-1">WhatsApp Orders</h3>
+          <p class="font-mono text-sm text-light-primary">+92 300 0000000</p>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5">
+          <h3 class="font-title font-semibold mb-1">Location</h3>
+          <p class="text-sm text-light-on-surface-variant">Gulshan Block B · Takeaway & Local Delivery</p>
+        </div>
+        <div class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-5">
+          <h3 class="font-title font-semibold mb-1">Opening Hours</h3>
+          <p class="text-sm text-light-on-surface-variant">Daily · 5:00 PM – 1:00 AM</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="bg-light-surface-container-lowest border-t border-light-outline-variant py-6">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-xs text-light-on-surface-variant">
+      <span>Drum Grill By Farhan · Sizzling Drums, Smokin' Taste!</span>
+      <div class="flex gap-6"><a href="#menu">Menu</a><a href="#about">About</a><a href="#contact">Contact Us</a></div>
+    </div>
+  </footer>
+
+  <div id="drawer-backdrop" class="fixed inset-0 z-50 hidden bg-black/40"></div>
+  <aside id="cart-drawer" class="fixed inset-y-0 right-0 z-50 w-full max-w-md bg-light-surface-container-lowest border-l border-light-outline-variant hidden flex-col">
+    <header class="flex items-center justify-between px-5 py-4 border-b border-light-outline-variant">
+      <h2 id="drawer-title" class="font-title text-lg font-semibold">Your Cart</h2>
+      <button id="close-cart-btn" type="button" class="p-2 rounded-full hover:bg-light-surface-container-low"><span class="material-symbols-outlined">close</span></button>
+    </header>
+    <div id="drawer-body" class="flex-1 overflow-y-auto p-5 flex flex-col gap-4"></div>
+    <footer id="drawer-footer" class="border-t border-light-outline-variant bg-light-surface-container-low p-5"></footer>
+  </aside>
+
+  <script>
+    (function () {
+      const CONFIG = {"name":"Drum Grill By Farhan","whatsappNumber":"923390006844","deliveryFee":150,"estimatedTime":"30–45 mins"};
+      const ITEMS = [{"id":"peri-bites","name":"Peri Bites 4pc","category":"starters","description":"Drum Grill Monster Bread Crummed Peri Bites Filled with Cheese & Chicken Mince with Dip of your Choice (Smoky, Herb, Spicy).","image":"./images/menu-peri-bites.jpg","variations":[{"label":"Smoky Dip","price":450},{"label":"Herb Dip","price":450},{"label":"Spicy Dip","price":450}]},{"id":"chicken-lollipop","name":"Chicken Lolipop 6pc","category":"starters","description":"Drum Grill Unique Bread Crummed Chicken Lollipops of Chicken Mince with Dip of your Choice (Smoky, Herb, Spicy).","image":"./images/menu-chicken-lollipop.jpg","variations":[{"label":"Smoky Dip","price":300},{"label":"Herb Dip","price":300},{"label":"Spicy Dip","price":300}]},{"id":"potato-sticks","name":"Potato Sticks 6pc","category":"starters","description":"","image":"./images/menu-potato-sticks.svg","variations":[{"label":"Standard","price":300}]},{"id":"hummus","name":"Hummus With Olive Oil","category":"starters","description":"Drum Grill Authentic Recipe of Signature Hummus served with our Special Bread with a Drizzle of Olive Oil.","image":"./images/menu-hummus.jpg","variations":[{"label":"Standard","price":550}]},{"id":"hot-sour-soup","name":"Drum Grill Soup - Hot & Sour","category":"soups-desserts","description":"","image":"./images/menu-hot-sour-soup.svg","variations":[{"label":"Standard","price":250}]},{"id":"qistah-dessert","name":"Drum Grill Special Dessert - Qistah","category":"soups-desserts","description":"A Middle Eastern Sweet Flavor of Milk and Cream With Honey and Dry Nuts.","image":"./images/menu-qistah-dessert.svg","variations":[{"label":"Standard","price":350}]},{"id":"loaded-fries","name":"Loaded Fries","category":"fries","description":"Fries, Sauce, Cheese, Meat.","image":"./images/menu-loaded-fries.jpg","variations":[{"label":"Chicken","price":850},{"label":"Beef","price":950}]},{"id":"fries","name":"Fries","category":"fries","description":"","image":"./images/menu-fries.svg","variations":[{"label":"Regular","price":350},{"label":"Bucket","price":550}]}];
+      let cart = JSON.parse(localStorage.getItem('drum_grill_cart') || '[]');
+      let selVar = {}; ITEMS.forEach(i => selVar[i.id] = 0);
+      let cat = 'all', query = '', view = 'cart', orderType = 'Delivery';
+      const saveCart = () => localStorage.setItem('drum_grill_cart', JSON.stringify(cart));
+
+      let slide = 0;
+      const slides = document.querySelectorAll('.hero-slide');
+      setInterval(() => {
+        slide = (slide + 1) % slides.length;
+        slides.forEach((s, i) => { s.classList.toggle('opacity-100', i === slide); s.classList.toggle('opacity-0', i !== slide); });
+      }, 6000);
+
+      function renderMenu() {
+        const q = query.trim().toLowerCase();
+        const list = ITEMS.filter(i => (cat === 'all' || i.category === cat) && (!q || i.name.toLowerCase().includes(q) || i.description.toLowerCase().includes(q)));
+        document.getElementById('menu-grid').innerHTML = list.map(item => {
+          const vi = selVar[item.id] || 0, v = item.variations[vi], key = item.id + '__' + v.label;
+          const inCart = cart.find(c => c.key === key);
+          return '<article class="flex flex-col justify-between bg-light-surface-container-lowest border border-light-outline-variant rounded-lg overflow-hidden">'
+            + '<div class="aspect-[4/3] bg-light-surface-container-low"><img src="' + item.image + '" alt="' + item.name + '" class="w-full h-full object-cover" /></div>'
+            + '<div class="p-4 flex flex-col gap-2 flex-1">'
+            + '<div class="flex justify-between gap-2"><h3 class="font-title text-lg font-semibold">' + item.name + '</h3><span class="font-mono text-sm font-semibold text-light-primary shrink-0">PKR ' + v.price + '/-</span></div>'
+            + (item.description ? '<p class="text-sm text-light-on-surface-variant">' + item.description + '</p>' : '')
+            + (item.variations.length > 1 ? '<div class="flex flex-wrap gap-1.5 pt-1">' + item.variations.map((o, idx) => '<button type="button" data-vi="' + item.id + '" data-vx="' + idx + '" class="var-btn px-2.5 py-1 rounded-full text-xs font-semibold border ' + (idx === vi ? 'bg-light-primary text-white border-light-primary' : 'border-light-outline-variant text-light-on-surface-variant') + '">' + o.label + ' · PKR ' + o.price + '/-</button>').join('') + '</div>' : '')
+            + '</div>'
+            + '<div class="p-4 pt-0">' + (inCart
+              ? '<div class="flex items-center justify-between bg-light-surface-container-low border border-light-outline-variant rounded-md px-3 py-1.5"><button data-qd="-1" data-qk="' + key + '" class="qty-btn px-2">-</button><span class="font-mono text-sm">' + inCart.qty + ' in cart</span><button data-qd="1" data-qk="' + key + '" class="qty-btn px-2 text-light-primary">+</button></div>'
+              : '<button data-add="' + item.id + '" class="add-btn w-full py-2.5 rounded-md bg-light-primary text-white font-semibold text-sm">Add to Cart</button>')
+            + '</div></article>';
+        }).join('');
+        document.getElementById('header-cart-count').textContent = cart.reduce((s, c) => s + c.qty, 0);
+        document.querySelectorAll('.var-btn').forEach(b => b.onclick = () => { selVar[b.dataset.vi] = Number(b.dataset.vx); renderMenu(); });
+        document.querySelectorAll('.add-btn').forEach(b => b.onclick = () => {
+          const it = ITEMS.find(x => x.id === b.dataset.add), v = it.variations[selVar[it.id] || 0], k = it.id + '__' + v.label;
+          const ex = cart.find(c => c.key === k);
+          if (ex) ex.qty++; else cart.push({ key: k, id: it.id, name: it.name, variation: v.label, price: v.price, image: it.image, qty: 1 });
+          saveCart(); renderMenu();
+        });
+        document.querySelectorAll('.qty-btn').forEach(b => b.onclick = () => {
+          const ix = cart.findIndex(c => c.key === b.dataset.qk);
+          if (ix > -1) { cart[ix].qty += Number(b.dataset.qd); if (cart[ix].qty <= 0) cart.splice(ix, 1); }
+          saveCart(); renderMenu();
+        });
+      }
+
+      function renderDrawer() {
+        const body = document.getElementById('drawer-body'), footer = document.getElementById('drawer-footer');
+        const sub = cart.reduce((s, c) => s + c.price * c.qty, 0);
+        if (view === 'cart') {
+          document.getElementById('drawer-title').textContent = 'Your Cart';
+          if (!cart.length) { body.innerHTML = '<p class="text-center py-12 text-light-on-surface-variant">Your cart is empty.</p>'; footer.innerHTML = ''; return; }
+          body.innerHTML = cart.map(c => '<div class="flex items-center gap-3 p-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant"><img src="' + c.image + '" class="w-14 h-14 rounded object-cover" /><div class="flex-1 min-w-0"><p class="font-semibold truncate">' + c.name + '</p><p class="font-mono text-xs text-light-primary">Rs. ' + (c.price * c.qty).toLocaleString() + '</p></div><div class="flex items-center gap-2"><button data-dk="' + c.key + '" data-dd="-1" class="dqty px-2">-</button><span class="font-mono text-sm">' + c.qty + '</span><button data-dk="' + c.key + '" data-dd="1" class="dqty px-2">+</button></div></div>').join('');
+          footer.innerHTML = '<div class="flex justify-between font-semibold mb-3"><span>Estimated Total (incl. Rs. 150 delivery)</span><span class="font-mono text-light-primary">Rs. ' + (sub + CONFIG.deliveryFee).toLocaleString() + '</span></div><button id="go-chk" class="w-full py-2.5 rounded-md bg-light-primary text-white font-semibold">Proceed to Checkout</button>';
+          body.querySelectorAll('.dqty').forEach(b => b.onclick = () => {
+            const ix = cart.findIndex(c => c.key === b.dataset.dk);
+            if (ix > -1) { cart[ix].qty += Number(b.dataset.dd); if (cart[ix].qty <= 0) cart.splice(ix, 1); }
+            saveCart(); renderMenu(); renderDrawer();
+          });
+          document.getElementById('go-chk').onclick = () => { view = 'checkout'; renderDrawer(); };
+        } else {
+          document.getElementById('drawer-title').textContent = 'Checkout';
+          const del = orderType === 'Delivery' ? CONFIG.deliveryFee : 0;
+          body.innerHTML = '<div class="grid grid-cols-2 gap-2"><button id="t-del" class="p-3 rounded border text-left ' + (orderType === 'Delivery' ? 'border-light-primary bg-light-surface-variant/40' : 'border-light-outline-variant') + '">Delivery (+Rs. 150)</button><button id="t-tak" class="p-3 rounded border text-left ' + (orderType === 'Takeaway' ? 'border-light-primary bg-light-surface-variant/40' : 'border-light-outline-variant') + '">Takeaway (Rs. 0)</button></div>'
+            + '<input id="cn" placeholder="Full Name *" class="w-full rounded border border-light-outline-variant px-3 py-2 text-sm" />'
+            + '<input id="cp" placeholder="Contact Number *" class="w-full rounded border border-light-outline-variant px-3 py-2 text-sm" />'
+            + (orderType === 'Delivery' ? '<textarea id="ca" rows="2" placeholder="Delivery Address *" class="w-full rounded border border-light-outline-variant px-3 py-2 text-sm"></textarea>' : '')
+            + '<input id="ci" placeholder="Special Instructions (Optional)" class="w-full rounded border border-light-outline-variant px-3 py-2 text-sm" />';
+          footer.innerHTML = '<div class="flex justify-between font-semibold mb-3"><span>Final Total</span><span class="font-mono text-light-primary">Rs. ' + (sub + del).toLocaleString() + '</span></div><button id="place-btn" class="w-full py-3 rounded-md bg-light-primary text-white font-semibold">Confirm Order</button>';
+          document.getElementById('t-del').onclick = () => { orderType = 'Delivery'; renderDrawer(); };
+          document.getElementById('t-tak').onclick = () => { orderType = 'Takeaway'; renderDrawer(); };
+          document.getElementById('place-btn').onclick = () => {
+            const name = document.getElementById('cn').value.trim();
+            const phone = document.getElementById('cp').value.trim();
+            const addr = orderType === 'Delivery' ? document.getElementById('ca').value.trim() : '';
+            const notes = document.getElementById('ci').value.trim();
+            if (!name || !phone || (orderType === 'Delivery' && !addr)) return;
+            const seq = Number(localStorage.getItem('drum_grill_order_seq') || '0') + 1;
+            localStorage.setItem('drum_grill_order_seq', String(seq));
+            const order = { restaurantName: CONFIG.name, whatsappNumber: CONFIG.whatsappNumber, orderId: 'ORD-2026-' + String(seq).padStart(3, '0'), customerName: name, customerPhone: phone, orderType, address: addr, instructions: notes, estimatedTime: CONFIG.estimatedTime, deliveryFee: CONFIG.deliveryFee, items: cart };
+            localStorage.setItem('drum_grill_last_order', JSON.stringify(order));
+            cart = []; saveCart();
+            window.location.href = './confirmation.html';
+          };
+        }
+      }
+
+      document.querySelectorAll('.cat-btn').forEach(b => b.onclick = () => {
+        cat = b.dataset.cat;
+        document.querySelectorAll('.cat-btn').forEach(x => {
+          const a = x === b;
+          x.classList.toggle('bg-light-primary', a); x.classList.toggle('text-light-on-primary', a); x.classList.toggle('border-light-primary', a);
+          x.classList.toggle('bg-light-surface-container-lowest', !a); x.classList.toggle('text-light-on-surface-variant', !a); x.classList.toggle('border-light-outline-variant', !a);
+        });
+        renderMenu();
+      });
+      document.getElementById('desktop-search').oninput = e => { query = e.target.value; renderMenu(); };
+      document.getElementById('open-cart-btn').onclick = () => { view = 'cart'; document.getElementById('drawer-backdrop').classList.remove('hidden'); document.getElementById('cart-drawer').classList.remove('hidden'); document.getElementById('cart-drawer').classList.add('flex'); renderDrawer(); };
+      const close = () => { document.getElementById('drawer-backdrop').classList.add('hidden'); document.getElementById('cart-drawer').classList.add('hidden'); document.getElementById('cart-drawer').classList.remove('flex'); };
+      document.getElementById('close-cart-btn').onclick = close;
+      document.getElementById('drawer-backdrop').onclick = close;
+      renderMenu();
+    })();
+  </script>
+</body>
+</html>

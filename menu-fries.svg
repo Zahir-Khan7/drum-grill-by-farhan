@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FAF2EE"/>
+      <stop offset="100%" stop-color="#EEE7E3"/>
+    </linearGradient>
+    <linearGradient id="fry1" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FBBF24"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+    <linearGradient id="fry2" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#FCD34D"/>
+      <stop offset="100%" stop-color="#F59E0B"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="400" cy="435" rx="195" ry="70" fill="#1E1B19" opacity="0.14"/>
+  <!-- Golden Fries Cluster -->
+  <g transform="translate(260, 120)">
+    <rect x="25" y="30" width="26" height="220" rx="6" transform="rotate(-14 25 30)" fill="url(#fry1)"/>
+    <rect x="65" y="10" width="26" height="240" rx="6" transform="rotate(-7 65 10)" fill="url(#fry2)"/>
+    <rect x="110" y="0" width="28" height="250" rx="6" transform="rotate(-2 110 0)" fill="url(#fry1)"/>
+    <rect x="155" y="8" width="26" height="240" rx="6" transform="rotate(4 155 8)" fill="url(#fry2)"/>
+    <rect x="198" y="22" width="26" height="225" rx="6" transform="rotate(10 198 22)" fill="url(#fry1)"/>
+    <rect x="235" y="42" width="25" height="205" rx="6" transform="rotate(16 235 42)" fill="url(#fry2)"/>
+    <rect x="45" y="55" width="25" height="200" rx="6" transform="rotate(-10 45 55)" fill="url(#fry2)"/>
+    <rect x="92" y="40" width="27" height="215" rx="6" transform="rotate(-3 92 40)" fill="url(#fry1)"/>
+    <rect x="138" y="38" width="27" height="215" rx="6" transform="rotate(3 138 38)" fill="url(#fry2)"/>
+    <rect x="182" y="52" width="25" height="200" rx="6" transform="rotate(9 182 52)" fill="url(#fry1)"/>
+  </g>
+  <!-- Craft Paper Bucket -->
+  <path d="M250 265 L550 265 L505 465 Q400 485 295 465 Z" fill="#9F3D00"/>
+  <path d="M250 265 Q400 285 550 265 L542 295 Q400 315 258 295 Z" fill="#C74E00"/>
+  <circle cx="400" cy="375" r="46" fill="#FFF8F5" opacity="0.95"/>
+  <text x="400" y="382" text-anchor="middle" font-family="sans-serif" font-weight="700" font-size="16" fill="#1E1B19">DRUM GRILL</text>
+  <!-- Ketchup Ramekin -->
+  <circle cx="615" cy="425" r="55" fill="#FFFFFF" stroke="#E1BFB2" stroke-width="3"/>
+  <circle cx="615" cy="425" r="42" fill="#DC2626"/>
+</svg>

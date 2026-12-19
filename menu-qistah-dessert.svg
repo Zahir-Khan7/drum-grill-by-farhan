@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" width="800" height="600">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#FFF8F5"/>
+      <stop offset="100%" stop-color="#F4ECE8"/>
+    </linearGradient>
+    <radialGradient id="cream" cx="45%" cy="40%" r="55%">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F5E6D3"/>
+    </radialGradient>
+    <linearGradient id="honey" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#F59E0B"/>
+      <stop offset="100%" stop-color="#D97706"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="600" fill="url(#bg)"/>
+  <ellipse cx="408" cy="330" rx="210" ry="190" fill="#33302D" opacity="0.12"/>
+  <circle cx="400" cy="310" r="190" fill="#FFFFFF" stroke="#E1BFB2" stroke-width="3"/>
+  <circle cx="400" cy="310" r="158" fill="url(#cream)" stroke="#E9E1DD" stroke-width="2"/>
+  <!-- Honey Swirls -->
+  <path d="M295 290 Q355 245 405 295 T505 280" fill="none" stroke="url(#honey)" stroke-width="14" stroke-linecap="round" opacity="0.88"/>
+  <path d="M310 345 Q385 385 455 330 T500 355" fill="none" stroke="url(#honey)" stroke-width="11" stroke-linecap="round" opacity="0.85"/>
+  <!-- Pistachios & Almonds -->
+  <ellipse cx="375" cy="270" rx="14" ry="8" transform="rotate(-25 375 270)" fill="#4D7C0F"/>
+  <ellipse cx="425" cy="292" rx="12" ry="7" transform="rotate(30 425 292)" fill="#65A30D"/>
+  <ellipse cx="348" cy="322" rx="13" ry="7" transform="rotate(15 348 322)" fill="#4D7C0F"/>
+  <ellipse cx="448" cy="340" rx="14" ry="8" transform="rotate(-18 448 340)" fill="#65A30D"/>
+  <!-- Roasted Almonds -->
+  <ellipse cx="405" cy="325" rx="15" ry="8" transform="rotate(42 405 325)" fill="#92400E"/>
+  <ellipse cx="362" cy="360" rx="13" ry="7" transform="rotate(-35 362 360)" fill="#B45309"/>
+  <ellipse cx="430" cy="260" rx="13" ry="7" transform="rotate(10 430 260)" fill="#92400E"/>
+  <circle cx="395" cy="296" r="5" fill="#FDE68A"/>
+  <circle cx="415" cy="350" r="4" fill="#FDE68A"/>
+  <!-- Rose Petal Garnish -->
+  <ellipse cx="398" cy="240" rx="10" ry="6" transform="rotate(-15 398 240)" fill="#BE123C" opacity="0.85"/>
+  <ellipse cx="470" cy="308" rx="9" ry="5" transform="rotate(40 470 308)" fill="#BE123C" opacity="0.85"/>
+</svg>

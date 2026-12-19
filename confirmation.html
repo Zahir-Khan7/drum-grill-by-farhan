@@ -1,0 +1,120 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>WhatsApp Order Confirmation — Drum Grill By Farhan</title>
+  
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script>
+    globalThis.tailwind = globalThis.tailwind || {};
+    globalThis.tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'flame-brand': '#E85D04',
+            'success': '#15803D',
+            'on-success': '#FFFFFF',
+            'light-primary': '#9F3D00',
+            'light-on-primary': '#FFFFFF',
+            'light-primary-container': '#C74E00',
+            'light-error': '#BA1A1A',
+            'light-error-container': '#FFDAD6',
+            'light-surface': '#FFF8F5',
+            'light-surface-container-lowest': '#FFFFFF',
+            'light-surface-container-low': '#FAF2EE',
+            'light-surface-container': '#F4ECE8',
+            'light-on-surface': '#1E1B19',
+            'light-surface-variant': '#FFDBCD',
+            'light-on-surface-variant': '#594137',
+            'light-outline': '#8D7165',
+            'light-outline-variant': '#E1BFB2',
+            'light-inverse-surface': '#33302D'
+          },
+          fontFamily: {
+            'display': ['"Red Hat Text"', 'sans-serif'],
+            'headline': ['"Red Hat Text"', 'sans-serif'],
+            'title': ['"Red Hat Text"', 'sans-serif'],
+            'body': ['"Instrument Sans"', 'sans-serif'],
+            'label': ['"Instrument Sans"', 'sans-serif'],
+            'mono': ['"Source Code Pro"', 'monospace']
+          }
+        }
+      }
+    };
+  </script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&family=Red+Hat+Text:wght@500;600;700&family=Source+Code+Pro:wght@500;600&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&display=block" rel="stylesheet" />
+
+  <style>.material-symbols-outlined { display:inline-block; width:1em; height:1em; line-height:1!important; overflow:hidden; vertical-align:middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased min-h-screen flex flex-col">
+  <header class="bg-light-surface-container-lowest border-b border-light-outline-variant">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 h-20 flex items-center justify-between">
+      <a href="./index.html" class="flex items-center gap-3">
+        <img src="./images/drum-grill-logo.jpg" alt="Drum Grill Logo" class="w-12 h-12 rounded-full object-cover border border-light-outline-variant" />
+        <div class="flex flex-col">
+          <span class="font-title font-semibold text-base leading-tight">Drum Grill</span>
+          <span class="text-xs text-light-on-surface-variant">By Farhan</span>
+        </div>
+      </a>
+      <a href="./index.html" class="inline-flex items-center gap-2 px-4 py-2 rounded-md border border-light-outline-variant bg-light-surface-container-lowest text-sm font-semibold">Return to Menu</a>
+    </div>
+  </header>
+
+  <main class="flex-1 py-10">
+    <div class="max-w-5xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col gap-6">
+      <section class="bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div>
+          <div class="flex items-center gap-3 mb-1">
+            <span class="text-xs font-semibold uppercase text-success">Ready for WhatsApp Submission</span>
+            <span id="d-order-id" class="font-mono text-sm px-2 py-0.5 rounded bg-light-surface-container-low border border-light-outline-variant">ORD-2026-001</span>
+          </div>
+          <h1 class="font-headline text-3xl font-bold">Your Order Summary is Ready</h1>
+          <p class="text-sm text-light-on-surface-variant mt-1">Click Open WhatsApp &amp; Send Order below to submit your order to Drum Grill.</p>
+        </div>
+        <div class="bg-light-surface-container-low border border-light-outline-variant rounded-lg px-4 py-3 shrink-0">
+          <div class="text-xs text-light-on-surface-variant">Estimated Time</div>
+          <div class="font-title text-lg font-semibold">30–45 mins</div>
+        </div>
+      </section>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-6 items-start">
+        <section class="lg:col-span-7 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-4">
+          <h2 class="font-title text-lg font-semibold border-b border-light-outline-variant pb-3">Order Summary</h2>
+          <div id="d-items" class="flex flex-col gap-3"></div>
+          <div class="border-t border-light-outline-variant pt-4 flex flex-col gap-1.5 text-sm">
+            <div class="flex justify-between"><span>Subtotal</span><span id="d-sub" class="font-mono"></span></div>
+            <div class="flex justify-between"><span>Delivery</span><span id="d-del" class="font-mono"></span></div>
+            <div class="flex justify-between font-semibold text-base pt-2 border-t border-light-outline-variant"><span>Final Total</span><span id="d-tot" class="font-mono text-light-primary"></span></div>
+          </div>
+        </section>
+        <section class="lg:col-span-5 bg-light-surface-container-lowest border border-light-outline-variant rounded-lg p-6 flex flex-col gap-4">
+          <h2 class="font-title text-lg font-semibold">WhatsApp Message Preview</h2>
+          <pre id="d-pre" class="whitespace-pre-wrap font-mono text-xs bg-light-surface-container-low border border-light-outline-variant rounded p-3"></pre>
+          <a id="d-wa" href="#" target="_blank" rel="noopener noreferrer" class="w-full py-3 rounded-md bg-success text-white font-semibold text-sm flex items-center justify-center gap-2">Open WhatsApp &amp; Send Order</a>
+        </section>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    (function () {
+      const sample = {"restaurantName":"Drum Grill By Farhan","whatsappNumber":"923390006844","orderId":"ORD-2026-001","customerName":"Ali Hassan","customerPhone":"0300 1234567","orderType":"Delivery","address":"House 14, Street 6, Gulshan Block B","instructions":"Extra smoky dip if possible","deliveryFee":150,"items":[{"name":"Peri Bites 4pc","variation":"Smoky Dip","qty":2,"price":450,"image":"./images/menu-peri-bites.jpg"},{"name":"Loaded Fries","variation":"Chicken","qty":1,"price":850,"image":"./images/menu-loaded-fries.jpg"},{"name":"Hummus With Olive Oil","variation":"Standard","qty":1,"price":550,"image":"./images/menu-hummus.jpg"}]};
+      let order = sample;
+      try { const raw = localStorage.getItem('drum_grill_last_order'); if (raw) order = JSON.parse(raw); } catch (e) {}
+      const sub = order.items.reduce((s, i) => s + i.price * i.qty, 0);
+      const del = order.orderType === 'Delivery' ? (order.deliveryFee ?? 150) : 0;
+      const tot = sub + del;
+      document.getElementById('d-order-id').textContent = order.orderId;
+      document.getElementById('d-sub').textContent = 'Rs. ' + sub.toLocaleString();
+      document.getElementById('d-del').textContent = 'Rs. ' + del.toLocaleString();
+      document.getElementById('d-tot').textContent = 'Rs. ' + tot.toLocaleString();
+      document.getElementById('d-items').innerHTML = order.items.map(i => '<div class="flex items-center justify-between gap-3 p-3 rounded-lg bg-light-surface-container-low border border-light-outline-variant"><div class="flex items-center gap-3"><img src="' + i.image + '" class="w-12 h-12 rounded object-cover" /><div><div class="font-semibold text-sm">' + i.qty + ' × ' + i.name + '</div><div class="text-xs text-light-on-surface-variant">' + (i.variation !== 'Standard' ? i.variation : '') + '</div></div></div><span class="font-mono text-sm">Rs. ' + (i.price * i.qty).toLocaleString() + '</span></div>').join('');
+      const msg = ['New Order – ' + order.restaurantName, 'Order ID: ' + order.orderId, 'Customer: ' + order.customerName, 'Phone: ' + order.customerPhone, 'Order Type: ' + order.orderType, '', 'Order Details:', ...order.items.map(i => i.qty + ' × ' + i.name + (i.variation !== 'Standard' ? ' (' + i.variation + ')' : '') + ' – Rs. ' + (i.price * i.qty).toLocaleString()), '', 'Subtotal: Rs. ' + sub.toLocaleString(), 'Delivery: Rs. ' + del.toLocaleString(), 'Total: Rs. ' + tot.toLocaleString(), ...(order.address ? ['Address: ' + order.address] : []), ...(order.instructions ? ['Instructions: ' + order.instructions] : []), '', 'Please confirm this order.'].join('\n');
+      document.getElementById('d-pre').textContent = msg;
+      document.getElementById('d-wa').href = 'https://wa.me/923390006844?text=' + encodeURIComponent(msg);
+    })();
+  </script>
+</body>
+</html>
